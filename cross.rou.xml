@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-04 13:46:46 by Eclipse SUMO netedit Version 1.24.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="imperfect_driver" carFollowModel="Krauss" sigma="0.5"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <trip id="t_0" depart="0.00" departLane="best" from="E1" to="-E0.59"/>
+    <flow id="f_0" type="imperfect_driver" begin="0.00" departLane="best" from="-E0" to="-E0.59" number="10" vehsPerHour="1500"/>
+</routes>
