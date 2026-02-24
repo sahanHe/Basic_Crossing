@@ -64,28 +64,6 @@ while traci.simulation.getMinExpectedNumber() > 0:
     print(traci.vehicle.getRoadID(CTRL_VEHICLE_ID))
 
     
-    ### Dictionary to store positions for other planners
-    # vehicle_positions = {}
-
-    # for veh_id in vehicle_ids:
-    #     if veh_id.startswith("t_0"):
-    #         continue  # Skip controlled vehicle for now
-    #     edge = traci.vehicle.getRoadID(veh_id)
-    #     lane = traci.vehicle.getLaneIndex(veh_id)
-    #     pos = traci.vehicle.getLanePosition(veh_id)
-    #     if veh_id not in vehicle_positions.keys():
-    #         vehicle_positions[veh_id] = {'edge': edge, 'lane': lane, 'pos': pos, 'dir': 'in', 'speed': traci.vehicle.getSpeed(veh_id)}
-    
-    #     if edge == "clusterJ5_J6_J7_J8_3":
-    #         vehicle_positions[veh_id]['dir'] = 'inside'
-    #     elif edge == "-E0.59":
-    #         vehicle_positions[veh_id]['dir'] = 'outside'
-    #     vehicle_positions[veh_id]['speed'] = traci.vehicle.getSpeed(veh_id)
-    #     vehicle_positions[veh_id]['accel'] = traci.vehicle.getAcceleration(veh_id)
-        # 
-        # print (f"Time {traci.simulation.getTime():.1f}s: Vehicle {veh_id} at position edge={edge}, pos={pos:.2f}, speed={speed:.2f} lane={lane}")    
-
-    # time.sleep(2)  # Slow down for visualization (optional)
 
 
     ### for game based trajectory planner
